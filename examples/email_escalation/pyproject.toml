@@ -6,13 +6,13 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "humanlayer",
-    "python-dotenv>=1.0.1",
+    "python-dotenv>=1.2.2",
     "rich>=13.0.0",
 ]
 
 [dependency-groups]
 dev = [
-    "black>=25.1.0",
+    "black>=26.3.1",
     "mypy>=1.15.0",
     "ruff>=0.9.6",
 ]
