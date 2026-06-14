@@ -38,9 +38,9 @@
   },
   "homepage": "https://github.com/humanlayer/humanlayer#readme",
   "dependencies": {
-    "@ai-sdk/openai": "^1.0.13",
+    "@ai-sdk/openai": "^3.0.71",
     "@humanlayer/sdk": "0.7.9",
-    "ai": "^4.0.26"
+    "ai": "^6.0.205"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
