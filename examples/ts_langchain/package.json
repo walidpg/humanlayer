@@ -22,13 +22,13 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@humanlayer/sdk": "0.7.9",
-    "langchain": "^0.2.19",
+    "langchain": "^1.4.5",
     "openai": "^4.0.0"
   },
   "devDependencies": {
     "@types/node": "^20.14.9",
     "ts-node": "^10.9.2",
-    "tsx": "^4.19.0",
+    "tsx": "^4.22.4",
     "typescript": "^5.5.2"
   }
 }
